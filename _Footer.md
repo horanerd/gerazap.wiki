@@ -1,0 +1,1 @@
+#Monitor# <img>![aquele...](https://lh3.googleusercontent.com/a/AGNmyxYCFBEt2mHlRhCc32MQxSY3c7tphwK6BWVCymz2Xg=s320)</img>
